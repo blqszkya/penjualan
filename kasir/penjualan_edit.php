@@ -2,10 +2,8 @@
 include 'header.php';
 include '../koneksi.php';
 
-// ambil id dari URL
 $id = $_GET['id'];
 
-// ambil data penjualan
 $penjualan = mysqli_query($koneksi, "
     SELECT penjualan.*, barang.nama_barang, barang.harga_jual 
     FROM penjualan 
@@ -14,11 +12,7 @@ $penjualan = mysqli_query($koneksi, "
 ");
 
 $p = mysqli_fetch_assoc($penjualan);
-
-// ambil semua barang
 $barang = mysqli_query($koneksi, "SELECT * FROM barang");
-
-// ambil user
 $user = mysqli_query($koneksi, "SELECT * FROM user");
 ?>
 

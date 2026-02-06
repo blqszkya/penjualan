@@ -2,7 +2,78 @@
 include 'header.php'; 
 include '../koneksi.php';
 ?>
-
+    <style>
+        body {
+            background: #e6f0ff;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            color: #2f4f7f;
+        }
+        .container {
+            margin-top: 50px;
+            margin-bottom: 50px;
+        }/
+        .panel {
+            background: #ffffff; 
+            border-radius: 24px; 
+            padding: 30px;
+            box-shadow: 0 15px 35px rgba(58,95,160,0.08);
+            border: 1px solid #c7dbf5;  *
+        }
+        .panel-heading {
+            background: transparent;
+            border-bottom: none;
+            margin-bottom: 20px;
+        }
+        .panel-heading h4 {
+            color: #3a5fa0;
+            font-weight: 700;
+            font-size: 24px;
+        }
+        .table {
+            border-radius: 15px;
+            overflow: hidden; 
+            border: none;
+            width: 100%;
+            background: #eaf0ff;
+        }
+        .table th {
+            background-color: #3a5fa0 !important;
+            color: white !important;
+            text-align: center;
+            padding: 12px;
+            font-weight: 600;
+            letter-spacing: 0.5px;
+        }
+        .table td {
+            text-align: center;
+            padding: 12px;
+            border-bottom: 1px solid #d6e4f8;
+            color: #2f4f7f;
+        }
+        .table tbody tr:nth-child(even) td {
+            background: #f0f5ff;
+        }
+        .table tbody tr:hover td {
+            background: #dce7ff;
+        }
+        .btn {
+            border-radius: 12px;
+            font-weight: 600;
+            transition: all 0.3s ease;
+            border: none;
+        }
+        .btn-info { background: #3a5fa0; color: white; }
+        .btn-warning { background: #6ca0ff; color: white; }
+        .btn-danger { background: #fd397a; color: white; }
+        .btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+            opacity: 0.9;
+        }
+        .pull-right {
+            margin-bottom: 15px;
+        }
+    </style>
 <div class="container">
     <div class="panel">
         <div class="panel-heading">

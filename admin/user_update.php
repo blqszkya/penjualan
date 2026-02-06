@@ -7,15 +7,13 @@
     $nama     = $_POST['nama'];
     $status   = $_POST['status'];
 
-    // ambil data user lama
     $cek = mysqli_query($koneksi, "SELECT * FROM user WHERE user_id='$id'");
     $d   = mysqli_fetch_assoc($cek);
 
-    // Jika password kosong, gunakan password lama
     if($password == "" || empty($password)){
-        $password_final = $d['password']; // password lama (sudah MD5)
+        $password_final = $d['password']; 
     } else {
-        $password_final = md5($password); // password baru → MD5
+        $password_final = md5($password); 
     }
 
     mysqli_query($koneksi, "UPDATE user SET 
