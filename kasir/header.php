@@ -134,6 +134,11 @@ $page = basename($_SERVER['PHP_SELF']);
                     </a>
                 </li>
 
+                                <li class="<?= ($page=='laporan.php')?'active':'' ?>">
+                    <a href="laporan.php"><i class="glyphicon glyphicon-list-alt"></i> Laporan</a>
+                </li>
+
+
                 <li>
                     <a href="logout.php">
                         <i class="glyphicon glyphicon-log-out"></i> Logout
